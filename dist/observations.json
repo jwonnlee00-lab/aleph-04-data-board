@@ -1707,7 +1707,7 @@
       "record_id": "live-jpy-krw-100-2026-12-22",
       "kstDate": "2026-12-22",
       "firstCollectedAt": "2026-12-21T16:51:30.894Z",
-      "collectedAt": "2026-12-21T16:51:30.894Z",
+      "collectedAt": "2026-12-22T14:59:15.477Z",
       "source": "https://api.frankfurter.dev/v2/providers/ecb/rate/JPY/KRW",
       "rawResponse": "{\"date\":\"2026-12-21\",\"base\":\"JPY\",\"quote\":\"KRW\",\"rate\":8.2492}",
       "value": {
@@ -1723,7 +1723,7 @@
         "source_name": "Frankfurter / ECB",
         "source_url": "https://api.frankfurter.dev/v2/providers/ecb/rate/JPY/KRW",
         "source_time": null,
-        "fetched_at": "2026-12-21T16:51:30.894Z",
+        "fetched_at": "2026-12-22T14:59:15.477Z",
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-22"
       },
@@ -1731,7 +1731,7 @@
     }
   ],
   "lastAttempt": {
-    "at": "2026-12-21T16:51:30.894Z",
+    "at": "2026-12-22T14:59:15.477Z",
     "kstDate": "2026-12-22",
     "ok": true,
     "reason": null
