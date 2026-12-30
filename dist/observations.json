@@ -1917,11 +1917,38 @@
         "record_date": "2026-12-30"
       },
       "sha256": "79d7ba208547344239da884990323ce035b460e44640c759f7227079604f8e74"
+    },
+    {
+      "signal_id": "jpy-krw-100",
+      "record_id": "live-jpy-krw-100-2026-12-31",
+      "kstDate": "2026-12-31",
+      "firstCollectedAt": "2026-12-30T15:08:52.826Z",
+      "collectedAt": "2026-12-30T15:08:52.826Z",
+      "source": "https://api.frankfurter.dev/v2/providers/ecb/rate/JPY/KRW",
+      "rawResponse": "{\"date\":\"2026-12-30\",\"base\":\"JPY\",\"quote\":\"KRW\",\"rate\":8.2041}",
+      "value": {
+        "date": "2026-12-30",
+        "base": "JPY",
+        "quote": "KRW",
+        "rate": 8.2041
+      },
+      "normalized_reading": {
+        "signal_id": "jpy-krw-100",
+        "normalized_value": 820.41,
+        "unit": "KRW/100JPY",
+        "source_name": "Frankfurter / ECB",
+        "source_url": "https://api.frankfurter.dev/v2/providers/ecb/rate/JPY/KRW",
+        "source_time": null,
+        "fetched_at": "2026-12-30T15:08:52.826Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-12-31"
+      },
+      "sha256": "6ff554a0f99950855d9023bae068c94c2b72c8198438266627d12d7023acc2bf"
     }
   ],
   "lastAttempt": {
-    "at": "2026-12-29T15:46:12.452Z",
-    "kstDate": "2026-12-30",
+    "at": "2026-12-30T15:08:52.826Z",
+    "kstDate": "2026-12-31",
     "ok": true,
     "reason": null
   },
